@@ -1,5 +1,11 @@
 package org.example.almacen.models.trabajadores;
 
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Setter
+@Getter
 public abstract class Trabajador {
     private int id;
     private String nombre;
