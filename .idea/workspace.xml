@@ -5,14 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b0169e63-9b95-422a-9d29-9f008d76ef46" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Camionero.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Encargado.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Espedicion.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Maquinista.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Preparador.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Recepcion.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Rango.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Rango.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/AlmacenApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/AlmacenApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Camionero.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Camionero.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Encargado.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Encargado.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Espedicion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Espedicion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Maquinista.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Maquinista.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Preparador.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Preparador.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Recepcion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Recepcion.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Trabajador.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Trabajador.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -47,22 +48,35 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.Almacen01 [:org.example.almacen.AlmacenApplication.main()].executor": "Run",
-    "Gradle.Almacen01 [dependencies].executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "models",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.Almacen01 [:org.example.almacen.AlmacenApplication.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Almacen01 [dependencies].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;models&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
-  <component name="RunManager">
+}</component>
+  <component name="RunManager" selected="Application.AlmacenApplication">
+    <configuration name="AlmacenApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.almacen.AlmacenApplication" />
+      <module name="Almacen01.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.almacen.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Almacen01 [dependencies]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -87,6 +101,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.AlmacenApplication" />
         <item itemvalue="Gradle.Almacen01 [dependencies]" />
       </list>
     </recent_temporary>
@@ -109,7 +124,8 @@
       <updated>1783615148455</updated>
       <workItem from="1783615149408" duration="4801000" />
       <workItem from="1783620054040" duration="1029000" />
-      <workItem from="1783699087813" duration="6844000" />
+      <workItem from="1783699087813" duration="7942000" />
+      <workItem from="1783962776576" duration="4678000" />
     </task>
     <servers />
   </component>
