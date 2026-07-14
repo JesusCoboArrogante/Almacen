@@ -31,6 +31,7 @@ public abstract class Trabajador {
         this.contrasena = generate(999, 100);
     }
 
+    //funcion que devuelve un numero entero entr 10000 y 99999 para el usuario y 100 a 999 para la contrasena
     public int generate(int maximo, int minimo ){
         Random numeroRandom = new Random();
                 int numer =  numeroRandom.nextInt(maximo) + minimo;

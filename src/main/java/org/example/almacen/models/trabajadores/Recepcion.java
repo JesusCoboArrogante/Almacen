@@ -25,4 +25,9 @@ public class Recepcion extends Trabajador{
 
 
 
+
+
+
+
+
 }
