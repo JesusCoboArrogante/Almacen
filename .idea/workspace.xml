@@ -5,12 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b0169e63-9b95-422a-9d29-9f008d76ef46" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/productos/Producto.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/productos/Temperatura.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/productos/Tipo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/proveedor/Proveedor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/tienda/tienda.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Recepcion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Recepcion.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Trabajador.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Trabajador.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,6 +41,8 @@
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
+    <option name="sortByType" value="true" />
+    <option name="sortKey" value="BY_TYPE" />
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
@@ -122,7 +122,9 @@
       <workItem from="1783620054040" duration="1029000" />
       <workItem from="1783699087813" duration="7942000" />
       <workItem from="1783962776576" duration="5584000" />
-      <workItem from="1784049615047" duration="4153000" />
+      <workItem from="1784049615047" duration="4326000" />
+      <workItem from="1784482533313" duration="179000" />
+      <workItem from="1784542582651" duration="2262000" />
     </task>
     <servers />
   </component>
