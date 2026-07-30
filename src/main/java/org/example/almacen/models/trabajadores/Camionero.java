@@ -12,7 +12,7 @@ public class Camionero extends Trabajador{
                 nombre,
                 apellido,
                 empresa,
-                Rango.RECEPCION,
+                Rango.CAMIONERO,
                 estancia
         );
     }
