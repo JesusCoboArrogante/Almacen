@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="b0169e63-9b95-422a-9d29-9f008d76ef46" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Camionero.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/almacen/models/trabajadores/Camionero.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,21 +41,21 @@
     <option name="sortByType" value="true" />
     <option name="sortKey" value="BY_TYPE" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.Almacen01 [:org.example.almacen.AlmacenApplication.main()].executor": "Run",
-    "Gradle.Almacen01 [dependencies].executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "config",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.Almacen01 [:org.example.almacen.AlmacenApplication.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Almacen01 [dependencies].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;dataBase&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Application.AlmacenApplication">
     <configuration name="AlmacenApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.almacen.AlmacenApplication" />
@@ -124,7 +123,8 @@
       <workItem from="1784482533313" duration="179000" />
       <workItem from="1784542582651" duration="2559000" />
       <workItem from="1785023320007" duration="113000" />
-      <workItem from="1785420891583" duration="6882000" />
+      <workItem from="1785420891583" duration="7495000" />
+      <workItem from="1785520131912" duration="475000" />
     </task>
     <servers />
   </component>
