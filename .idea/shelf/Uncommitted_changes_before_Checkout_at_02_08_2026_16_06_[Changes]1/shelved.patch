@@ -1,0 +1,32 @@
+Index: src/main/java/org/example/almacen/config/Config.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package org.example.almacen.config;\r\n\r\nimport org.slf4j.Logger;\r\nimport org.slf4j.LoggerFactory;\r\n\r\nimport java.io.IOException;\r\nimport java.io.InputStream;\r\n\r\nimport java.util.IllegalFormatCodePointException;\r\nimport java.util.Properties;\r\npublic class Config {\r\n\r\n    private static Config instance;\r\n    private static String resourceName = \"config.properties\";\r\n    private static boolean focerIOExceptionForTest = false;\r\n    private final Properties properties;\r\n    private final Logger log = LoggerFactory.getLogger(Config.class);\r\n\r\n\r\n    private Config() throws IOException{\r\n        log.info(\"Creando la instacia de la clase Config.\");\r\n        this.properties = new Properties();\r\n\r\n        try (InputStream input = getClass().getClassLoader().getResourceAsStream(resourceName)){\r\n            if (focerIOExceptionForTest){\r\n                throw new IOException(\"Exception forzar para test\");\r\n            }\r\n\r\n            if (input == null){\r\n                log.warn(\"No se encontro el archivo %s. Se usan valores por defectos\".formatted(resourceName));\r\n                setDefaults();\r\n            }else {\r\n                log.info(\"Se cargo el archivo de propiedades correctamente:{} \", resourceName);\r\n                properties.load(input);\r\n            }\r\n        } catch (IOException ex){\r\n            log.error(\"Error al cargar el archivo de propiedades. Se usaran valores por defecto\", ex);\r\n            System.err.println(\"Error al cargar el archivo de proiedades. Se usaran valores por defecto\");\r\n            setDefaults();\r\n\r\n        }\r\n    }\r\n\r\n    public static synchronized Config getInstance() throws IOException{\r\n        if (instance == null){\r\n            instance = new Config();\r\n        }\r\n        return instance;\r\n    }\r\n\r\n    static synchronized void resertForTest(){\r\n        instance = null;\r\n    }\r\n\r\n    static synchronized  void setResourceNameForTest(String newResourceName){\r\n        resourceName = newResourceName == null || newResourceName.isBlank()?\"config.properties\" : newResourceName;\r\n    }\r\n\r\n    static synchronized void setFocerIOExceptionForTest(boolean value){\r\n        focerIOExceptionForTest = value;\r\n    }\r\n\r\n    private void setDefaults(){\r\n        properties.setProperty(\"database.url\",\"jdbc:h2:mem:funko:DB_CLOSE_DEPLAY=-1\");\r\n        properties.setProperty(\"cache.size\",\"5\");\r\n        properties.setProperty(\"database.init.tables\",\"true\");\r\n    }\r\n\r\n    public String getDatabaseUrl(){\r\n        return properties.getProperty(\"database.url\");\r\n    }\r\n\r\n    public int getCacheSize(){\r\n        return Integer.parseInt(properties.getProperty(\"cache.size\"));\r\n    }\r\n\r\n    public boolean isDataInitTables(){\r\n        return Boolean.parseBoolean(properties.getProperty(\"database.init.tables\"));\r\n    }\r\n\r\n\r\n\r\n}\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/org/example/almacen/config/Config.java b/src/main/java/org/example/almacen/config/Config.java
+--- a/src/main/java/org/example/almacen/config/Config.java	(revision 335b64a7f6a3c1ec6ebbcd0e0d73ced5c1809cd5)
++++ b/src/main/java/org/example/almacen/config/Config.java	(date 1785679576125)
+@@ -67,17 +67,21 @@
+     }
+ 
+     public String getDatabaseUrl(){
++
+         return properties.getProperty("database.url");
+     }
+ 
+     public int getCacheSize(){
++
+         return Integer.parseInt(properties.getProperty("cache.size"));
+     }
+ 
+     public boolean isDataInitTables(){
++
+         return Boolean.parseBoolean(properties.getProperty("database.init.tables"));
+     }
+ 
+ 
+ 
++
+ }
